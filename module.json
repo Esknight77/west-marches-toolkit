@@ -2,7 +2,7 @@
   "id": "west-marches-toolkit",
   "title": "West Marches Toolkit",
   "description": "Sword Coast GM tools (weather, travel, encounters, settlements, dungeons, location pins) and switchable adventure locations: load a location's scenes and journal when the party goes there, pack it away when they leave.",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "url": "https://github.com/Esknight77/west-marches-toolkit",
   "manifest": "https://raw.githubusercontent.com/Esknight77/west-marches-toolkit/main/module.json",
   "download": "https://raw.githubusercontent.com/Esknight77/west-marches-toolkit/main/west-marches-toolkit.zip",
